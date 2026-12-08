@@ -9,7 +9,7 @@
 {% assign trainer = include.trainer | default: "Wolfgang Reimesch" %}
 
 <div class="container {{ position_class }}" id="{{ anchor_id }}">
-    <div class="content"{% if sold_out %} style="color:darkgrey"{% endif %}>
+    <div class="content{% if sold_out %} content--soldout{% endif %}">
         {{ include.date }} (online)<br>
         {% include timeline-language-note.html delivery_lang=include.delivery_lang online=true %}
         <strong class="blue-head">ADOC <br>(CPSA-Advanced)</strong><br>
@@ -22,11 +22,11 @@
         {% endif %}
 
         {% if sold_out %}
-            <p style="color:red;">({{ include.status_note }})</p>
+            <p class="timeline-status">({{ include.status_note }})</p>
         {% endif %}
 
         {% if include.few_seats %}
-            <p style="font-weight: bold; color: #ff6600;">{{ include.few_seats }}</p>
+            <p class="timeline-few-seats">{{ include.few_seats }}</p>
         {% endif %}
 
         {% if include.pricing %}
@@ -35,9 +35,9 @@
         </p>
         {% endif %}
 
-        <a href="/info-adoc/"><button class="button buttonAdoc">Mehr Info</button></a>
+        <a class="button buttonAdoc" href="/info-adoc/">Mehr Info</a>
         {% unless include.hide_register %}
-            <a href="https://trainings.arc42.org/anmeldung/?kurs={{ anchor_id }}&amp;via=arc42.de"><button class="button buttonAnmeldung">Anmeldung</button></a>
+            <a class="button buttonAnmeldung" href="https://trainings.arc42.org/anmeldung/?kurs={{ anchor_id }}&amp;via=arc42.de">Anmeldung</a>
         {% endunless %}
     </div>
 </div>

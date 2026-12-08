@@ -13,7 +13,7 @@ sidebar:
 
 
 
-# Allgemeine Geschäftsbedingungen für Schulungen (AGB)
+## Allgemeine Geschäftsbedingungen für Schulungen (AGB)
  
 Download als [PDF](/downloads/terms.pdf)
 

@@ -252,7 +252,7 @@
 .resource-filter span {
   min-width: 1.65rem;
   padding: 0.05rem 0.35rem;
-  color: var(--arc42-slate);
+  color: var(--arc42-text-muted); /* slate #6f777d measured 4.1:1 on #f2f3f3 */
   background: #f2f3f3;
   border-radius: 3px;
   font-size: 0.72rem;
@@ -656,7 +656,8 @@
   width: max-content;
   animation: firmen-logos-scroll 35s linear infinite;
 }
-.firmen-logos:hover .firmen-logos__track { animation-play-state: paused; }
+.firmen-logos:hover .firmen-logos__track,
+.firmen-logos.is-paused .firmen-logos__track { animation-play-state: paused; }
 .firmen-logos__track + .firmen-logos__track { margin-top: 1.4em; }
 .firmen-logos__track--reverse {
   animation-duration: 42s;
@@ -686,11 +687,39 @@
   from { transform: translateX(0); }
   to { transform: translateX(-50%); }
 }
+/* Pause control (WCAG 2.2.2). Pulled up into the band's bottom margin so it
+   reads as belonging to the band; quiet outline so it never competes with the
+   page's calls to action. */
+/* (0,2,0): must beat the theme's .page__content p margin (0,1,1), which loads
+   after this @imported sheet — see the cascade note in arc42-de.css. */
+.page__content .firmen-logos__control {
+  margin: -5em 0 3em;
+  text-align: right;
+}
+.firmen-logos__toggle {
+  min-height: 44px;
+  padding: 0 1rem;
+  color: var(--arc42-primary);
+  background: #ffffff;
+  border: 1px solid var(--arc42-border);
+  border-radius: 6px;
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.firmen-logos__toggle:hover { border-color: var(--arc42-primary-hover); }
+.firmen-logos__toggle:focus-visible {
+  outline: 3px solid var(--arc42-primary);
+  outline-offset: 2px;
+}
 @media (prefers-reduced-motion: reduce) {
   .firmen-logos__track { animation: none; }
+  .firmen-logos__control { display: none; }
 }
 @media print {
-  .firmen-logos { display: none; }
+  .firmen-logos,
+  .firmen-logos__control { display: none; }
 }
 
 /* ==========================================================================

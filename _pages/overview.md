@@ -108,7 +108,7 @@ feature_row11:
   excerpt: 'Bekannte Risiken und angehäufte technische Schulden. Welche potentiellen Probleme lauern im und um das System? Über welche Schwächen beklagen sich die Entwicklungsteams?<br><small>Icon von Flaticon.com</small>'
   url: "https://docs.arc42.org/section-11/"
   btn_label: "mehr dazu ..."
-  btn_class: "btn--danger"    
+  btn_class: "btn--inverse"    
 
 feature_row12:
 - image_path: /images/template/12-glossary-overview.png

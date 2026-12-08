@@ -4,6 +4,14 @@
 
 @charset "utf-8";
 
+// Link colours. The theme derives its link teal as mix(#000, $info-color, 20%)
+// = #2f7d95, and the visited shade from it: 4.68:1 / 3.59:1 on white, 3.41:1 /
+// 2.61:1 on the Gainsboro timeline cards — visited links failed AA everywhere.
+// Same hue, darker: link #266579 6.52:1 on white, 4.76:1 on Gainsboro; the
+// derived visited shade #477c8d 4.63:1 on white. Must sit before the imports
+// because the theme declares these with !default.
+$link-color: #266579;
+
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
 @import "minimal-mistakes"; // main partials
 

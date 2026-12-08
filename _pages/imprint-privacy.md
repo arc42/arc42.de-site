@@ -9,18 +9,18 @@ header:
 
 privacy-reports:
   - title: "CookieMetrix Scan"
-    excerpt: "![](/images/privacy/cookiemetrix-report.png)<br> "
+    excerpt: "![](/images/privacy/cookiemetrix-report.webp)<br> "
     
 
   - title: "PiwiK-Pro cookie-scan"
-    excerpt: "![](/images/privacy/piwikreport.png)<br> "
+    excerpt: "![](/images/privacy/piwikreport.webp)<br> "
         
   - title: "Osano cookie-scan"
     excerpt: "![](/images/privacy/osano-report.png)<br> "
     
 ---
 
-# Impressum und Datenschutzerklärung
+## Impressum und Datenschutzerklärung
 
 ### Anbieter
 
