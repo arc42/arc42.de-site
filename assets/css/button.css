@@ -26,14 +26,14 @@
   color: white;
 }
 
-.buttonBlue {background-color: #008CBA;} /* Blue */
+.buttonBlue {background-color: #00658a;} /* blue, deepened from #008CBA (3.85:1) — white 6.5:1 */
 .buttonRed {background-color: #c33b21;} /* darkened tomato — white ≈5.4:1 (decided 2026-08-11) */
 .buttonGrey {background-color: DimGray; color: white;}
 .buttonRoyalBlue {background-color: #4169E1; color: seashell;} 
 .buttonHome {background-color: #EEE8AA; color: darkslategray;} 
 
 .buttonAnmeldung {background-color: #c33b21;} /* darkened tomato — white ≈5.4:1 (decided 2026-08-11) */
-.buttonDownload {background-color: #008CBA;} /* Blue */
+.buttonDownload {background-color: #00658a;} /* blue, deepened from #008CBA (3.85:1) — white 6.5:1 */
 
 .buttonMSA {background-color: LightSkyBlue; color: black;} 
 .buttonReq4Arc {background-color: #F5B700; color: black;} 
@@ -41,6 +41,24 @@
 .buttonAdoc {background-color: Pink; color: black;}
 
 .buttonTerms {background-color: DimGray;}
+
+/* Buttons are links (<a class="button …">), no longer <button> nested in <a>
+   (invalid HTML, two tab stops per CTA). Minimal Mistakes styles a:visited and
+   a:hover at (0,1,1), which outranks .button and every .buttonX at (0,1,0), so
+   the text colours are restated here for both link states. Hover comes last
+   at equal specificity so it wins over the per-variant colours. */
+a.button:link,
+a.button:visited { color: white; text-decoration: none; }
+a.buttonRoyalBlue:link,
+a.buttonRoyalBlue:visited { color: seashell; }
+a.buttonHome:link,
+a.buttonHome:visited { color: darkslategray; }
+a.buttonMSA:link, a.buttonMSA:visited,
+a.buttonReq4Arc:link, a.buttonReq4Arc:visited,
+a.buttonImprove:link, a.buttonImprove:visited,
+a.buttonAdoc:link, a.buttonAdoc:visited { color: black; }
+a.button:hover,
+a.button:focus-visible { color: white; text-decoration: none; }
 
 .margin_bottom {
     margin-bottom: 6px;

@@ -24,12 +24,12 @@ Every item states how you know it is done.
 |---|---|---|---|---|
 | 1 | Registration flow end to end | P0 | M | **Done** — branch `improve-the-flow` |
 | 2 | Free content → course bridges | P0 | M | **Done** — branch `improve-the-flow` |
-| 3 | Contrast & focus conformance | P0 | M | Partial — branch `schulungen-redesign`: hero scrim, hover text swap deleted, tomato `#c33b21` + DESIGN.md sync. Still open: timeline inline colours (3.3), focus rings (3.4) |
+| 3 | Contrast & focus conformance | P0 | M | Partial — branch `schulungen-redesign`: hero scrim, hover text swap deleted, tomato `#c33b21` + DESIGN.md sync. Branch `fix/audit-polish-harden-optimize` (audit 2026-12-08): timeline inline colours → classes (3.3), link teal darkened to `#266579` site-wide, `#008CBA` → `#00658a`, `/overview/` `btn--danger` dropped, `/publikationen/` filter counts. Still open: focus rings (3.4) |
 | 4 | `/schulungen/` as a decision document | P1 | M | **Done except 4.6** (testimonials, blocked on quotes) — branch `schulungen-redesign`: course cards from `site.data.trainings`, trainer portraits, fact row, course-bridge close, sidebar duplicate merged |
 | — | Client-logo band (not in original plan) | — | — | **Done** — branch `improve-the-flow` |
 | 5 | `/consulting/` gets an ask | P1 | S | Open |
-| 6 | Markup & tap-target cleanup | P2 | M | Open |
-| 7 | Image and asset hygiene | P2 | S | Open |
+| 6 | Markup & tap-target cleanup | P2 | M | Partial — branch `fix/audit-polish-harden-optimize`: zero `a > button` (37 → 0, with `:link`/`:visited` rules in `button.css`); h1→h3 skips fixed on `/info-improve/`, `/imprint/`, `/terms/`; logo band got a pause control (WCAG 2.2.2). Still open: per-course headings on `/termine/`, tap-target sizes |
+| 7 | Image and asset hygiene | P2 | S | Partial — branch `fix/audit-polish-harden-optimize`: gallery originals 6240 px → 2560 px (54 MB → 3.7 MB), 404/privacy/article PNGs → WebP, oversized heroes re-exported, `/consulting/` hero WebP. Still open: `width`/`height` on content images, `srcset`. Body scripts left without `defer` on purpose: they already sit at the end of `<body>` |
 | 8 | Content nits | P3 | S | Open |
 | — | Course pricing data | P1 | S | **Blocked** — other repo |
 

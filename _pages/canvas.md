@@ -28,7 +28,7 @@ um Ihren aktuellen Bedürfnissen gerecht zu werden:
 - Das [Tech Stack Canvas](https://techstackcanvas.io) schließlich ist ein neuer Ansatz von [INNOQ](https://innoq.com), um alle relevanten Technologien Ihres Stacks auf einer einzigen Seite zu dokumentieren. Dokumentieren Sie die geplanten Technologien für ein neues Projekt, aber auch den Status Quo der bestehenden Produkte. Äußerst empfehlenswert!
 
 
-<a href="https://canvas.arc42.org/"><button class="button buttonRoyalBlue buttonCanvas">Mehr dazu auf der Canvas-Website</button></a>
+<a class="button buttonRoyalBlue buttonCanvas" href="https://canvas.arc42.org/">Mehr dazu auf der Canvas-Website</a>
 
 <br>
 

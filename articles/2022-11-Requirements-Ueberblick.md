@@ -63,7 +63,7 @@ Falls Ihnen der Name _Kenworth Montana_ etwas sagt, dann war einer der Detailaus
 Wenn nicht, dann wissen Sie bestimmt nicht, worum es bei dem ganzen System geht.
 Wir haben das Beispiel absichtlich so gestaltet, dass Ihnen der Überblick kaum gelingen kann - aber wir glauben, Sie verstehen das Problem.
 
-![Zu viele Details](/images/articles/22-11-overview/too-many-details.png)
+![Zu viele Details](/images/articles/22-11-overview/too-many-details.webp)
 
 Am Ende dieser Seite finden Sie die Auflösung...
 

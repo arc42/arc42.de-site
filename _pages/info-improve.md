@@ -26,7 +26,7 @@ Diese Ansätze integrieren Sie zielgerichtet mit Ihrem Tagesgeschäft.
 > IMPROVE zeigt systematische Auswege aus kritischen Situationen.
 
 
-### Inhalt
+## Inhalt
 • Grundlagen und Kernbegriffe der Verbesserung
 • Systematisch bestehende Systeme analysieren
 • Probleme und Risiken mit Hilfe von Breitensuche finden
@@ -37,7 +37,7 @@ Diese Ansätze integrieren Sie zielgerichtet mit Ihrem Tagesgeschäft.
 
 
 
-### und nun...
+## und nun...
 
 <p class="course-actions">
   <a class="btn btn--arc42-amber" href="https://trainings.arc42.org/anmeldung/?via=arc42.de">Anmeldung zum Kurs</a>

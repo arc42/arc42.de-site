@@ -59,7 +59,7 @@
 {%- assign tc_info_url = tc_info_url | strip -%}
 
 <div class="container {{ tc_position_class }}" id="{{ tc_anchor_id }}">
-    <div class="content"{% if tc_sold_out %} style="color:darkgrey"{% endif %}>
+    <div class="content{% if tc_sold_out %} content--soldout{% endif %}">
         {% if tc_online %}{{ include.date }} (online)<br>{% elsif include.location %}{{ include.date }}, {{ include.location }}<br>{% else %}{{ include.date }}<br>{% endif %}
         {% include timeline-language-note.html delivery_lang=include.delivery_lang online=tc_online %}
         <strong class="blue-head">{{ tc_title | escape }}{% if tc_cert != "" %}<br>
@@ -75,11 +75,11 @@
         {% endif %}
 
         {% if tc_sold_out %}
-            <p style="color:red;">({{ include.status_note }})</p>
+            <p class="timeline-status">({{ include.status_note }})</p>
         {% endif %}
 
         {% if include.few_seats %}
-            <p style="font-weight: bold; color: #ff6600;">{{ include.few_seats }}</p>
+            <p class="timeline-few-seats">{{ include.few_seats }}</p>
         {% endif %}
 
         {%- comment -%} Credits are iSAQB credits: a course without a
@@ -96,9 +96,9 @@
             </p>
         {% endif %}
 
-        {% if tc_info_url != "" %}<a href="{{ tc_info_url }}"><button class="button">{{ tc_info_label }}</button></a>{% endif %}
+        {% if tc_info_url != "" %}<a class="button" href="{{ tc_info_url }}">{{ tc_info_label }}</a>{% endif %}
         {% unless include.hide_register %}
-            <a href="{{ tc_register_url }}?kurs={{ tc_anchor_id }}&amp;via=arc42.de"><button class="button buttonAnmeldung">{{ tc_register_label }}</button></a>
+            <a class="button buttonAnmeldung" href="{{ tc_register_url }}?kurs={{ tc_anchor_id }}&amp;via=arc42.de">{{ tc_register_label }}</a>
         {% endunless %}
     </div>
 </div>
