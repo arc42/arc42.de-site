@@ -37,6 +37,9 @@ Für jede Firma: offizielle Website, Brandfetch-Markenseite (meist SVG/PNG zum D
 | GEA Farm Technologies GmbH | https://www.gea.com | https://brandfetch.com/gea.com | https://commons.wikimedia.org/w/index.php?search=GEA+Group+logo |
 | Kassenärztliche Vereinigung Hessen (KV Hessen) | https://www.kvhessen.de | https://brandfetch.com/kvhessen.de | https://commons.wikimedia.org/w/index.php?search=Kassen%C3%A4rztliche+Vereinigung+Hessen+logo |
 | Bose (Bose Automotive/Corporation) | https://www.bose.com | https://brandfetch.com/bose.com | https://commons.wikimedia.org/w/index.php?search=Bose+logo |
+| Infineon Technologies AG | https://www.infineon.com | https://brandfetch.com/infineon.com | https://commons.wikimedia.org/w/index.php?search=Infineon+logo |
+| Allianz | https://www.allianz.de | https://brandfetch.com/allianz.com | https://commons.wikimedia.org/w/index.php?search=Allianz+logo |
+| Baader Bank AG | https://www.baaderbank.de | https://brandfetch.com/baaderbank.de | https://commons.wikimedia.org/w/index.php?search=Baader+Bank+logo |
 
 ## Hinweise
 - Domains stammen aus den E-Mail-Adressen der Anmeldungssheets — bei manchen Firmen (z. B. Bosch Rexroth, ABUS, Schenck) kann die tatsächliche Markenseite auf einer Unterdomain der Konzernwebsite liegen; bei Bedarf über die Website-Suche prüfen.
@@ -63,3 +66,16 @@ Die 9 zuletzt ergänzten stammen von Wikimedia Commons:
 Bei `randstad.svg` und `provinzial.svg` wurde eine fehlende `viewBox` ergänzt
 (Werte = deklarierte `width`/`height`), sonst keine Änderungen an den Dateien.
 Der Trademark-Hinweis oben gilt unverändert auch für diese 9.
+
+### Ergänzt 2026-12-08: Infineon, Allianz, Baader Bank
+
+Damit 27 Logos im Band (Zeile 1: + Infineon, Baader; Zeile 2: + Allianz).
+
+| Datei | Quelle | Änderungen |
+|---|---|---|
+| `infineon.svg` | Infineon-Website, Hauptnavigation (`/etc.clientlibs/ifx/components/common/mainnavigation/clientlibs/resources/logo.svg`) | keine |
+| `allianz.svg` | Commons: File:Allianz logo.svg | blauen Hintergrund-Kasten entfernt, Schrift/Adler von Weiß auf Allianz-Blau `#003781`, `viewBox` eng auf das Logo zugeschnitten |
+| `baader.svg` | Baader-Bank-Website, Kopfzeile (`datocms-assets.com/146209/1734953397-mode-positive.svg`) | Füllung von Weiß (`#FEFEFB`, für dunklen Grund) auf Schwarz |
+
+Graustufen und Größe macht wie bei allen anderen das CSS (`filter: grayscale(1)`,
+`max-height: 44px`); beim Hover erscheint die Farbversion.
