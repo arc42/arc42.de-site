@@ -11,7 +11,7 @@ sidebar:
   nav: "about"
 ---
 
-# General Terms and Conditions for Training (GTC)
+## General Terms and Conditions for Training (GTC)
  
 Download as [PDF](/downloads/terms-en.pdf)
 

@@ -3,6 +3,8 @@ title: "Systematische Architekturdokumentation (ADOC)"
 layout: splash
 permalink: /info-adoc/
 header:
+  # &shy;: gives phones a break point; <title> keeps using the plain title above
+  title: "Systematische Architektur&shy;dokumentation (ADOC)"
   overlay_filter: rgba(15, 80, 180, 0.5)
   overlay_image: /images/splash/learn-header-helloquence.jpg
   caption: "Photo: [**helloquence**](https://unsplash.com/photos/5fNmWej4tAA)"
@@ -19,7 +21,7 @@ In diesem praxisorientierten Hands-on Training lernen Sie, unter praktischen Ran
 
 ADOC hilft Ihnen, Ihre Architekturdokumentation in kürzester Zeit zu verbessern. Im Workshop arbeiten Sie an der Dokumentation ihrer eigenen Systeme, auf Wunsch stellen wir zusätzliche Fallbeispiele bereit. Sie dokumentieren mit Hilfe verschiedener Architektursichten (Kontext-, Baustein-, Laufzeit- und Deploymentsicht) sowie querschnittlicher Konzepte und Architekturentscheidungen und adressieren damit unterschiedliche Stakeholder.
 
-### Praktische Übungen
+## Praktische Übungen
 Sie erarbeiten anhand praktischer Übungen die wesentlichen Bestandteile hilfreicher Architekturdokumentation, insbesondere:
 
 * Prägnante Formulierung von Aufgabenstellung
@@ -34,7 +36,7 @@ Sie erarbeiten anhand praktischer Übungen die wesentlichen Bestandteile hilfrei
 Priorisierung und Schwerpunktsetzung erfolgt in Abstimmung mit den Teilnehmenden.
 Für die praktischen Übungen ist ein Laptop hilfreich, aber nicht unbedingt notwendig.
 
-### Inhalt
+## Inhalt
 * Grundlagen von Dokumentation
 * Wesentliche Bestandteile effektiver Dokumentation
 * Kontextabgrenzung und Architektursichten erklären
@@ -48,7 +50,7 @@ Büchern „arc42 in Aktion“ und „arc42 by Example“.
 
 
 
-### und nun...
+## und nun...
 
 <p class="course-actions">
   <a class="btn btn--arc42-amber" href="https://trainings.arc42.org/anmeldung/?via=arc42.de">Anmeldung zum Kurs</a>

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 505" role="img" aria-labelledby="bt bd" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 505" role="group" aria-labelledby="bt" aria-describedby="bd" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">
   <title id="bt">Die arc42-Methodik: sechs Tätigkeiten und ihre Beziehungen</title>
   <desc id="bd">Sechs nummerierte Tätigkeiten, verbunden durch Doppelpfeile; jedes Kästchen verlinkt auf seine Beschreibung weiter unten. Eine Stakeholder-Gruppe oben links tauscht sich sowohl mit Anforderungen klären als auch mit Kommunizieren und dokumentieren aus. Strukturen entwerfen und Konzepte entwerfen überlappen in der Mitte: Struktur-Entscheidungen und Konzepte beeinflussen sich direkt. Darunter: Kommunizieren und dokumentieren, Umsetzung begleiten sowie Analysieren und bewerten, das wieder in die Klärung der Anforderungen zurückwirkt.</desc>
   <style>
@@ -36,7 +36,7 @@
   <path class="rel" marker-start="url(#ah)" marker-end="url(#ah)" d="M100,146 C88,244 96,322 114,389"/>
 
   <!-- 1 Anforderungen klären -->
-  <a href="#anforderungen-klaeren" aria-label="Tätigkeit 1: Anforderungen klären">
+  <a href="#anforderungen-klaeren" aria-label="Anforderungen klären 1">
     <rect class="box" x="240" y="28" width="240" height="86"/>
     <text class="lbl" x="360" y="66">Anforderungen</text>
     <text class="lbl" x="360" y="90">klären</text>
@@ -45,14 +45,14 @@
   </a>
 
   <!-- 3 Konzepte zuerst, 2 Strukturen darüber: die Überlappung ist die Aussage -->
-  <a href="#konzepte-entwerfen" aria-label="Tätigkeit 3: querschnittliche Konzepte entwerfen">
+  <a href="#konzepte-entwerfen" aria-label="Konzepte entwerfen 3">
     <rect class="box" x="335" y="185" width="215" height="110"/>
     <text class="lbl" x="460" y="230">Konzepte</text>
     <text class="lbl" x="460" y="254">entwerfen</text>
     <circle class="badge" cx="550" cy="185" r="13"/>
     <text class="bno" x="550" y="190">3</text>
   </a>
-  <a href="#strukturen-entwerfen" aria-label="Tätigkeit 2: Strukturen entwerfen">
+  <a href="#strukturen-entwerfen" aria-label="Strukturen entwerfen 2">
     <rect class="box" x="180" y="230" width="190" height="80"/>
     <text class="lbl" x="258" y="262">Strukturen</text>
     <text class="lbl" x="258" y="286">entwerfen</text>
@@ -62,21 +62,21 @@
   <rect class="olap" x="335" y="230" width="35" height="65" pointer-events="none"/>
 
   <!-- untere Reihe; Kasten 4 etwas breiter als im Englischen, für "und dokumentieren" -->
-  <a href="#kommunizieren" aria-label="Tätigkeit 4: kommunizieren und dokumentieren">
+  <a href="#kommunizieren" aria-label="Kommunizieren und dokumentieren 4">
     <rect class="box" x="40" y="395" width="215" height="84"/>
     <text class="lbl" x="147" y="429">Kommunizieren</text>
     <text class="lbl" x="147" y="453">und dokumentieren</text>
     <circle class="badge" cx="40" cy="395" r="13"/>
     <text class="bno" x="40" y="400">4</text>
   </a>
-  <a href="#umsetzung-begleiten" aria-label="Tätigkeit 5: Umsetzung begleiten">
+  <a href="#umsetzung-begleiten" aria-label="Umsetzung begleiten 5">
     <rect class="box" x="295" y="395" width="165" height="84"/>
     <text class="lbl" x="377" y="429">Umsetzung</text>
     <text class="lbl" x="377" y="453">begleiten</text>
     <circle class="badge" cx="295" cy="395" r="13"/>
     <text class="bno" x="295" y="400">5</text>
   </a>
-  <a href="#analysieren-bewerten" aria-label="Tätigkeit 6: analysieren und bewerten">
+  <a href="#analysieren-bewerten" aria-label="Analysieren und bewerten 6">
     <rect class="box" x="500" y="390" width="180" height="92"/>
     <text class="lbl" x="590" y="424">Analysieren</text>
     <text class="lbl" x="590" y="448">und bewerten</text>

@@ -239,7 +239,7 @@ Wenn Sie mehr zu den Kapiteln wissen wollen, lesen Sie weiter oder lernen Sie no
 
 <hr>
 
-# Mehr Details
+## Mehr Details
 
 <div id="introduction-goals">
   {% include lazyloading_feature_row id="feature_row1" type="left" %}
@@ -290,7 +290,7 @@ Wenn Sie mehr zu den Kapiteln wissen wollen, lesen Sie weiter oder lernen Sie no
 </div>
 
 
-# Weitere Informationen
+## Weitere Informationen
 
 So - jetzt kennen Sie die einzelnen Teile des Templates. Gerne können Sie noch weiterlesen:
 

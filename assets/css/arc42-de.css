@@ -124,7 +124,7 @@ p.training-language-note {
   display: none; /* desktop: the rail is always open, no toggle needed */
   margin: 0;
   padding: 0.5em 1em;
-  color: #7a8288;
+  color: #55657a; /* was #7a8288: 3.9:1 on white, below AA at this size */
   font-family: inherit;
   font-size: 0.75em;
   font-weight: bold;
@@ -702,8 +702,13 @@ a.arc42-lang__item:focus-visible {
      inert while .arc42-nav__prio is hidden here; left in place rather than
      ripped out, since it costs nothing and documents the original intent.) */
 
-  .arc42-nav__more-txt { display: none; }
-  .arc42-nav__more { padding: 0.45rem 0.6rem; }
+  /* Visually hidden, NOT display:none: "Mehr" is the button's only accessible
+     name. The positioned button keeps the clipped box inside the band. */
+  .arc42-nav__more { position: relative; padding: 0.45rem 0.6rem; }
+  .arc42-nav__more-txt {
+    position: absolute; width: 1px; height: 1px; margin: -1px;
+    overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
+  }
 
   .arc42-drawer__group--prio { display: block; }
   .arc42-drawer__inner { grid-template-columns: 1fr; gap: 1.2rem; }
@@ -717,6 +722,21 @@ a.arc42-lang__item:focus-visible {
 @media (max-width: 420px) {
   .arc42-nav { padding-left: 0.5rem; padding-right: 0.5rem; gap: 0.5rem; }
   .arc42-nav__right { gap: 0.5rem; min-width: 0; }
+}
+
+/* Below 390px (360px Android phones, 320px = 400% zoom on a 1280px screen) the
+   band still needed 382px and pushed the menu button off-screen. Brand, CTA and
+   language pill each give a little; nothing is dropped. */
+@media (max-width: 389px) {
+  .arc42-nav,
+  .arc42-nav__right { gap: 0.35rem; }
+  .arc42-nav__logo { height: 24px; }
+  .arc42-nav__cta,
+  .arc42-nav__cta:link,
+  .arc42-nav__cta:visited { padding: 0.5rem 0.6rem; font-size: 0.875rem; }
+  .arc42-lang__item,
+  .arc42-lang__item:link,
+  .arc42-lang__item:visited { padding: 0.4rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -1372,6 +1392,37 @@ html { overflow-x: clip; }
 .course-card .course-card__alt b { font-weight: 700; }
 .course-card--flagship .course-card__alt { color: var(--arc42-on-deep-muted); }
 .course-card--flagship .course-card__alt b { color: #ffffff; }
+
+/* Scrim between hero photo and hero text. The per-page overlay_filter tints the
+   whole photo evenly, which left titles at 1.4-1.9:1 over bright spots (About
+   has no filter at all). The scrim darkens the text side only; the photo keeps
+   its light on the right. Navy = --arc42-ink-strong. */
+.page__hero--overlay::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(28, 44, 68, 0.58);
+  pointer-events: none;
+}
+.page__hero--overlay > .wrapper { position: relative; }
+@media (min-width: 1024px) {
+  .page__hero--overlay::before {
+    background: linear-gradient(90deg, rgba(28, 44, 68, 0.6) 50%, rgba(28, 44, 68, 0.1));
+  }
+}
+.page__hero--overlay .page__title { overflow-wrap: break-word; }
+@media (max-width: 340px) {
+  /* "Softwarearchitektur" must fit on one line (293px at the theme size, 288px
+     available). h1. outranks the theme, whose rules load after this file. */
+  .page__hero--overlay h1.page__title { font-size: 1.75rem; }
+}
+
+/* The table-of-contents label is an h2 for the outline; keep its bar look. */
+.toc h2.nav__title {
+  margin: 0;
+  padding: 0.5rem 0.75rem;
+  border-bottom: 0;
+}
 
 /* Kicker line above the home-page hero title ("Open source · 13 languages ·
    since 2005"). Amber as on the former arc42.org hero; the shadow matches the

@@ -345,13 +345,15 @@
 }
 .resource-item__marker--talk { color: #5f4800; background: #fff0b8; }
 .resource-item__marker--video { color: #7b2418; background: #ffe3de; }
-.resource-item__body { max-width: 70ch; }
+.resource-item__body { min-width: 0; max-width: 70ch; }
 .resource-item__body h2 {
   margin: 0.25rem 0 0.35rem;
   color: var(--arc42-ink-strong);
   font-size: 1.2rem;
   line-height: 1.25;
   text-wrap: balance;
+  overflow-wrap: break-word;
+  hyphens: auto;
 }
 .resource-item__body > p:last-child {
   margin: 0;
