@@ -8,7 +8,7 @@ header:
   # Link-Vorschau braucht JPEG, siehe gallery.md. Aus dem WebP erzeugt.
   og_image: /images/splash/canvas-splash.jpg
   caption: "Background photo credit: [**Samantha Gades**](https://unsplash.com/de/@srosinger3997)"
-  overlay_filter: rgba(0, 0, 0, 0.6)
+  overlay_filter: rgba(0, 0, 0, 0.3)
   actions:
   - label: "&#8594; Zur Canvas-Website"
     url: https://canvas.arc42.org/
