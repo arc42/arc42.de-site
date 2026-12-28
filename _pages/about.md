@@ -27,7 +27,7 @@ Mehr unter [systemsguild.eu](https://systemsguild.eu), [b-agile.de](https://b-ag
 
 ## arc42 ist ein Community-Projekt
 
-Das arc42-Template gibt es in vielen Sprachen, von Tschechisch über Ungarisch bis Traditionelles Chinesisch, seit Oktober 2026 auch auf Türkisch. Möglich machen das Übersetzer:innen und Mitwirkende aus vielen Ländern, die Texte übersetzen, Formate beisteuern, Beispiele schreiben und die Werkzeuge verbessern.
+Das arc42-Template gibt es in vielen Sprachen, von Tschechisch über Französisch bis Ungarisch. Zuletzt hinzugekommen sind Chinesisch (vereinfacht und traditionell), Türkisch (dank [tecnovy](https://tecnovy.com)), Aserbaidschanisch und Vietnamesisch. Möglich machen das Übersetzer:innen und Mitwirkende aus vielen Ländern, die Texte übersetzen, Formate beisteuern, Beispiele schreiben und die Werkzeuge verbessern.
 
 Wer das ist, steht auf [arc42.org: Die Community hinter arc42](https://arc42.org/about/#community).
 Mitmachen? Template und Übersetzungen leben auf [GitHub](https://github.com/arc42/arc42-template): Fehler melden, Verbesserungen vorschlagen oder eine neue Sprache beitragen.
